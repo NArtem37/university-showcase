@@ -1,0 +1,33 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Проекты{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'projects/styles.css' %}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+  <img src="{% static 'projects/logo.PNG' %}" alt="Логотип" class="brand__logo">
+</div>
+      <nav class="nav">
+        <a href="/" class="nav__link">Проекты</a>
+        <a href="/admin/" class="nav__link">Админ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© СГУГиТ, витрина проектов</span>
+    </div>
+  </footer>
+</body>
+</html>
